@@ -1,4 +1,4 @@
-import Navbar from "../../components/navs/nav";
+import Navbar from "../../components/navs/usernav";
 import Sidebar from "../../components/Sidebar/Sidebar";
 import HomePage from "../../components/HomePage";
 
